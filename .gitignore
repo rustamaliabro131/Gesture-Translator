@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment / config
+config.json
+
+# Logs
+*.log
+stdout.txt
+stderr.txt
+extract_out.txt
+extract_err.txt
+
+# Dataset (2.2 GB - not included in repo)
+leapGestRecog/
+
+# IDE
+.vscode/
+.idea/

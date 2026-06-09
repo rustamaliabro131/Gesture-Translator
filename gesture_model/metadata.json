@@ -1,0 +1,23 @@
+{
+  "label_to_id": {
+    "cup": 0,
+    "fist": 1,
+    "l_shape": 2,
+    "ok": 3,
+    "open_palm": 4,
+    "pointing": 5,
+    "thumbs_up": 6
+  },
+  "id_to_label": {
+    "0": "cup",
+    "1": "fist",
+    "2": "l_shape",
+    "3": "ok",
+    "4": "open_palm",
+    "5": "pointing",
+    "6": "thumbs_up"
+  },
+  "feature_dim": 51,
+  "samples": 560,
+  "accuracy": 0.9821428571428571
+}

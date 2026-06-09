@@ -1,0 +1,28 @@
+{
+  "patterns": {
+    "01111": {
+      "text": "Bye Bye!",
+      "name": "bye"
+    },
+    "11111": {
+      "text": "Hello Everyone",
+      "name": "hello"
+    },
+    "10001": {
+      "text": "Take it easy!",
+      "name": "hang_loose"
+    },
+    "11100": {
+      "text": "Three!",
+      "name": "three"
+    },
+    "10000": {
+      "text": "No way!",
+      "name": "thumbs_down"
+    },
+    "10011": {
+      "text": "I Love You!",
+      "name": "i_love_you"
+    }
+  }
+}
